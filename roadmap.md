@@ -7,3 +7,6 @@
 - [ ] Today, Subjects, chapter (notes, flashcards, quiz), Ask Florence, Progress rose, Settings (with delete account and privacy notice)
 - [ ] Offline chapter downloads on the phone
 - [ ] Google Play listing text, screenshots, and the first Android build (needs the user's Google Play developer account)
+
+## Content loads
+- [ ] Run AP2_load_part_1_of_3.sql (parts 2 and 3 not uploaded yet)
