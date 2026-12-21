@@ -1,13 +1,17 @@
 {
   "expo": {
-    "name": "Sihat Study Hub",
+    "name": "Florence",
     "slug": "p27ad12e291ea4b6fbda4f12c99b68ffd",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "scheme": "p27ad12e291ea4b6fbda4f12c99b68ffd",
-    "platforms": ["ios", "android", "web"],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "ios": {
       "supportsTablet": false,
       "requireFullScreen": true,
@@ -24,10 +28,16 @@
       "expo-status-bar",
       "expo-web-browser",
       "expo-image",
-      "expo-font"
+      "expo-font",
+      "expo-secure-store"
     ],
     "android": {
-      "package": "app.sihatstudyhub.tj6mwm"
-    }
+      "package": "app.sihatstudyhub.tj6mwm",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#141b2d"
+      }
+    },
+    "backgroundColor": "#141b2d"
   }
 }

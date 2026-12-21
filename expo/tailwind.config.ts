@@ -24,9 +24,24 @@ export default {
         destructive: { DEFAULT: semantic("destructive"), foreground: semantic("destructive-foreground") },
         border: semantic("border"),
         input: semantic("input"),
+        // Fixed brand colours, the same in both appearances.
+        night: { DEFAULT: "#141b2d", panel: "#1e2740" },
+        lamp: "#f4b23e",
+        linen: "#fbf6ec",
+        mist: "#9aa3ba",
+        "deep-amber": "#9c5a08",
       },
       // Spacing steps (Space and rhythm): gap-item, px-margin, mt-group, pt-pause, …; mirrored as `space` in lib/theme.ts.
       spacing: { inline: "4px", stack: "8px", item: "12px", inset: "16px", margin: "20px", group: "32px", pause: "48px", hero: "96px" },
+      // Each weight is its own font file: pick the family, never add font-bold.
+      fontFamily: {
+        display: ["Fraunces_600SemiBold"],
+        sans: ["InstrumentSans_400Regular"],
+        "sans-medium": ["InstrumentSans_500Medium"],
+        "sans-semibold": ["InstrumentSans_600SemiBold"],
+        "sans-bold": ["InstrumentSans_700Bold"],
+        mono: ["IBMPlexMono_400Regular"],
+      },
       borderWidth: { hairline: hairlineWidth() },
       height: { hairline: hairlineWidth() },
       borderRadius: {

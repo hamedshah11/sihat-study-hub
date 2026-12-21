@@ -11,40 +11,56 @@ export const space = { inline: 4, stack: 8, item: 12, inset: 16, margin: 20, gro
 export const hairline = StyleSheet.hairlineWidth;
 
 // Hex mirror of the RGB channels in global.css — change a token in both places.
+// Florence: "Study by lamplight." Night ward and Lamplight carry the brand, Linen is the paper;
+// Fraunces for display, Instrument Sans for everything else; things settle like a lamp being set down.
 export const palette = {
   light: {
-    background: "#f2f2f7",
-    foreground: "#000000",
+    background: "#fbf6ec",
+    foreground: "#141b2d",
     card: "#ffffff",
-    cardForeground: "#000000",
-    primary: "#0040dd",
-    primaryForeground: "#ffffff",
-    secondary: "#e5e5ea",
-    secondaryForeground: "#000000",
-    muted: "#e5e5ea",
-    mutedForeground: "#5c5c61",
-    destructive: "#d70015",
+    cardForeground: "#141b2d",
+    primary: "#141b2d",
+    primaryForeground: "#fbf6ec",
+    secondary: "#f1ece2",
+    secondaryForeground: "#141b2d",
+    muted: "#f1ece2",
+    mutedForeground: "#5d6680",
+    destructive: "#a23a4b",
     destructiveForeground: "#ffffff",
-    border: "#e7e7e8",
-    input: "#e5e5ea",
+    border: "#efe8dc",
+    input: "#8f8271",
   },
   dark: {
-    background: "#000000",
-    foreground: "#ffffff",
-    card: "#1c1c1e",
-    cardForeground: "#ffffff",
-    primary: "#409cff",
-    primaryForeground: "#000000",
-    secondary: "#2c2c2e",
-    secondaryForeground: "#ffffff",
-    muted: "#2c2c2e",
-    mutedForeground: "#98989d",
-    destructive: "#ff453a",
-    destructiveForeground: "#000000",
-    border: "#38383a",
-    input: "#2c2c2e",
+    background: "#141b2d",
+    foreground: "#fbf6ec",
+    card: "#1e2740",
+    cardForeground: "#fbf6ec",
+    primary: "#f4b23e",
+    primaryForeground: "#141b2d",
+    secondary: "#283150",
+    secondaryForeground: "#fbf6ec",
+    muted: "#232c46",
+    mutedForeground: "#9aa3ba",
+    destructive: "#e2737f",
+    destructiveForeground: "#141b2d",
+    border: "#2c3756",
+    input: "#68759c",
   },
 } as const;
+
+// Fixed brand colours, the same in both appearances (Night screens: welcome, tour, session complete).
+export const brand = {
+  night: "#141b2d",
+  nightPanel: "#1e2740",
+  lamp: "#f4b23e",
+  linen: "#fbf6ec",
+  deepAmber: "#9c5a08",
+  mist: "#9aa3ba",
+  roseRing: "#29324d",
+} as const;
+
+// Petal colours identify subjects only, in the brand book's order. Never for status.
+export const petals = ["#f4b23e", "#8bb8f0", "#8cc5a2", "#b9a4f2", "#e2737f", "#6fc7c0", "#e9773e", "#e8d9b0"] as const;
 
 export type ColorScheme = keyof typeof palette;
 export type ThemeColors = (typeof palette)[ColorScheme];

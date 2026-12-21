@@ -2,6 +2,7 @@
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import "../global.css";
 import Constants from "expo-constants";
+import { useFonts } from "expo-font";
 import { Stack, ThemeProvider } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { colorScheme } from "nativewind";
@@ -57,6 +58,15 @@ export const unstable_settings = {
 export default function RootLayout() {
   const scheme = useAppColorScheme();
   const entranceReady = useEntranceReady();
+  // One file per weight, so only the weights Florence uses ship with the app.
+  const [fontsLoaded, fontError] = useFonts({
+    Fraunces_600SemiBold: require("@expo-google-fonts/fraunces/600SemiBold/Fraunces_600SemiBold.ttf"),
+    InstrumentSans_400Regular: require("@expo-google-fonts/instrument-sans/400Regular/InstrumentSans_400Regular.ttf"),
+    InstrumentSans_500Medium: require("@expo-google-fonts/instrument-sans/500Medium/InstrumentSans_500Medium.ttf"),
+    InstrumentSans_600SemiBold: require("@expo-google-fonts/instrument-sans/600SemiBold/InstrumentSans_600SemiBold.ttf"),
+    InstrumentSans_700Bold: require("@expo-google-fonts/instrument-sans/700Bold/InstrumentSans_700Bold.ttf"),
+    IBMPlexMono_400Regular: require("@expo-google-fonts/ibm-plex-mono/400Regular/IBMPlexMono_400Regular.ttf"),
+  });
 
   useLayoutEffect(() => {
     // Native applies app.json's userInterfaceStyle itself; on web nothing reads it, so seed NativeWind's store.
@@ -72,6 +82,8 @@ export default function RootLayout() {
 
   // A few milliseconds on Android and web, while storage answers which screens have had their entrance.
   if (!entranceReady) return null;
+  // A font that fails to load falls back to the system face rather than holding the app on a blank screen.
+  if (!fontsLoaded && !fontError) return null;
 
   return (
     // Native gesture components need this root, and Expo Router does not provide it.
