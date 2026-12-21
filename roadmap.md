@@ -9,4 +9,5 @@
 - [ ] Google Play listing text, screenshots, and the first Android build (needs the user's Google Play developer account)
 
 ## Content loads
-- [ ] Run AP2_load_part_1_of_3.sql (parts 2 and 3 not uploaded yet)
+- [x] Run AP2_load_part_1_of_3.sql (chapters 1 to 5 loaded as drafts)
+- [ ] Run parts 2 and 3 of the Anatomy and Physiology II load (waiting for the user to upload them)
